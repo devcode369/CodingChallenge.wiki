@@ -1,5 +1,7 @@
 CodingChalleges
 1) Implementation of Minesweeper Game in c#
    
-   
-![MinesSweepers](https://github.com/devcode369/CodingChallenge/assets/112822009/780aa715-8c67-4481-956b-f721aeed3e43)
+
+![min2](https://github.com/devcode369/CodingChallenge/assets/112822009/8685ffce-7a9a-4998-a3dc-a3e5361f034f)
+
+![Min1](https://github.com/devcode369/CodingChallenge/assets/112822009/b0059d59-036c-4fb0-aefe-3b2741933536)
